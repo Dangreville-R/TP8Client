@@ -5,10 +5,9 @@ TP8Client::TP8Client(QWidget *parent)
 {
     ui.setupUi(this);
     socket = new QTcpSocket(this);
+	QObject::connect(socket, SIGNAL(connected()), this, SLOT(SocketConnected()));
 }
-
-void connectToHost(const QString& hostName, quint16 port);   
-
+ 
 
 void TP8Client::onpushButtonConnexionClicked()
 {
@@ -22,6 +21,27 @@ void TP8Client::onpushButtonConnexionClicked()
 		socket->connectToHost(ip, portAsInt);
     }
 }
+
+void TP8Client::SocketConnected()
+{
+    ui.labelEtatConnexion->setText("Connecté");
+}
+
+void TP8Client::onpushButtonDegreClicked()
+{
+
+}
+
+void TP8Client::onpushButtonFarenheitClicked()
+{
+
+}
+
+void TP8Client::onpushButtonHumiditeClicked()
+{
+
+}
+
 
 TP8Client::~TP8Client()
 {}

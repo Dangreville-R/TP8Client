@@ -18,6 +18,10 @@ private:
     QTcpSocket* socket;
 
 public slots:
+    void SocketConnected();
     void onpushButtonConnexionClicked();
+    void onpushButtonDegreClicked();
+    void onpushButtonFarenheitClicked();
+    void onpushButtonHumiditeClicked();
 };
 
