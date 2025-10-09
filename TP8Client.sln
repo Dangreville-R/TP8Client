@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.13.35825.156 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TP8Client", "TP8Client\TP8Client.vcxproj", "{13E8B4FD-29A6-4573-8C52-EEAAD5DA51DF}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TP8Client", "TP8Client.vcxproj", "{13E8B4FD-29A6-4573-8C52-EEAAD5DA51DF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,6 +20,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {F68CAAED-5554-4DF8-A28D-AF2F8F62AEFF}
+		SolutionGuid = {5DB607DC-3C0E-4BD9-8F1A-C0C20E59B3BC}
 	EndGlobalSection
 EndGlobal

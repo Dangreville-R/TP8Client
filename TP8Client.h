@@ -19,9 +19,11 @@ private:
 
 public slots:
     void SocketConnected();
-    void onpushButtonConnexionClicked();
-    void onpushButtonDegreClicked();
-    void onpushButtonFarenheitClicked();
-    void onpushButtonHumiditeClicked();
+	void onpushButtonDeconnexionClicked();
+    void SocketDisconnected();
+    void SocketReadyRead();
+    void onButtonConnexionClicked();
+	void onpushButtonDemandeClicked();
+   // void onpushButtonDemande();
 };
 
