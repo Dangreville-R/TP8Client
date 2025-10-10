@@ -4,6 +4,7 @@
 #include "TP8Client.h"
 #include "ui_TP8Client.h"
 #include <QTcpSocket.h>
+#include <qtcpserver.h>
 
 class TP8Client : public QMainWindow
 {
@@ -16,6 +17,7 @@ public:
 private:
     Ui::TP8ClientClass ui;
     QTcpSocket* socket;
+	QTcpServer* server;
 
 public slots:
     void SocketConnected();
@@ -24,6 +26,6 @@ public slots:
     void SocketReadyRead();
     void onButtonConnexionClicked();
 	void onpushButtonDemandeClicked();
-   // void onpushButtonDemande();
+    void SocketError(QAbstractSocket::SocketError error);
 };
 

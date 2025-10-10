@@ -14,6 +14,7 @@ TP8Client::TP8Client(QWidget *parent)
 	QObject::connect(socket, SIGNAL(connected()), this, SLOT(SocketConnected())); // connecté
     QObject::connect(socket, SIGNAL(disconnected()), this, SLOT(SocketDisconnected())); // déconnecté
     QObject::connect(socket, SIGNAL(readyRead()), this, SLOT(SocketReadyRead())); // read réponse
+    QObject::connect(socket, SIGNAL(error(QAbstractSocket::SocketError)), this, SLOT(SocketError(QAbstractSocket::SocketError)));
 }
  
 
@@ -70,6 +71,16 @@ void TP8Client::SocketReadyRead()
 	ui.labelReponse->setText(response);
 }
 
+void TP8Client::SocketError(QAbstractSocket::SocketError error)
+{
+    ui.labelEtatConnexion->setText("Erreur de connexion : " + socket->errorString());
+}
+
+
+
+
+
+
 //void TP8Client::onpushButtonHumiditeClicked()
 //{
 //
@@ -78,5 +89,3 @@ void TP8Client::SocketReadyRead()
 
 TP8Client::~TP8Client()
 {}
-
-    
